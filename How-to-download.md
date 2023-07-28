@@ -1,4 +1,4 @@
-## How to download, install and play the game:
+## How to download, install and play the game
 
 **Part 1**
 
